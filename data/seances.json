@@ -2199,7 +2199,7 @@
             6
           ],
           "prescrit": "6/6",
-          "charge_prescrite": 62.5,
+          "charge_prescrite": 65.0,
           "reps": [],
           "charge": null
         },
@@ -2210,7 +2210,7 @@
             8
           ],
           "prescrit": "8/8",
-          "charge_prescrite": 75.0,
+          "charge_prescrite": 77.5,
           "reps": [],
           "charge": null
         },
@@ -2232,7 +2232,7 @@
             12
           ],
           "prescrit": "12/12",
-          "charge_prescrite": 32.0,
+          "charge_prescrite": 34.3,
           "reps": [],
           "charge": null
         },
@@ -2243,7 +2243,7 @@
             12
           ],
           "prescrit": "12/12",
-          "charge_prescrite": 35.0,
+          "charge_prescrite": 37.5,
           "reps": [],
           "charge": null
         }
@@ -2262,7 +2262,7 @@
             6
           ],
           "prescrit": "6/6",
-          "charge_prescrite": 72.5,
+          "charge_prescrite": 75.0,
           "reps": [],
           "charge": null
         },
@@ -2273,7 +2273,7 @@
             8
           ],
           "prescrit": "8/8",
-          "charge_prescrite": 77.0,
+          "charge_prescrite": 79.5,
           "reps": [],
           "charge": null
         },
@@ -2284,7 +2284,7 @@
             10
           ],
           "prescrit": "10/10",
-          "charge_prescrite": 55.0,
+          "charge_prescrite": 57.5,
           "reps": [],
           "charge": null
         },
@@ -2295,7 +2295,7 @@
             8
           ],
           "prescrit": "8/8",
-          "charge_prescrite": 77.0,
+          "charge_prescrite": 79.5,
           "reps": [],
           "charge": null
         },
@@ -2317,7 +2317,7 @@
             10
           ],
           "prescrit": "10/10",
-          "charge_prescrite": 23.0,
+          "charge_prescrite": 25.3,
           "reps": [],
           "charge": null
         }
@@ -2336,7 +2336,7 @@
             8
           ],
           "prescrit": "8/8",
-          "charge_prescrite": 22.0,
+          "charge_prescrite": 24.0,
           "reps": [],
           "charge": null
         },
@@ -2347,7 +2347,7 @@
             10
           ],
           "prescrit": "10/10",
-          "charge_prescrite": 59.0,
+          "charge_prescrite": 61.3,
           "reps": [],
           "charge": null
         },
@@ -2358,7 +2358,7 @@
             10
           ],
           "prescrit": "10/10",
-          "charge_prescrite": 39.0,
+          "charge_prescrite": 41.3,
           "reps": [],
           "charge": null
         },
@@ -2421,7 +2421,7 @@
             12
           ],
           "prescrit": "12/12",
-          "charge_prescrite": 24.3,
+          "charge_prescrite": 25.55,
           "reps": [],
           "charge": null
         },
@@ -2432,7 +2432,7 @@
             8
           ],
           "prescrit": "8/8",
-          "charge_prescrite": 38.3,
+          "charge_prescrite": 40.5,
           "reps": [],
           "charge": null
         },
@@ -2476,7 +2476,7 @@
             12
           ],
           "prescrit": "12/12",
-          "charge_prescrite": 33.8,
+          "charge_prescrite": 36.0,
           "reps": [],
           "charge": null
         }
@@ -2496,7 +2496,7 @@
             6
           ],
           "prescrit": "7/6/6",
-          "charge_prescrite": 62.5,
+          "charge_prescrite": 65.0,
           "reps": [],
           "charge": null
         },
@@ -2508,7 +2508,7 @@
             8
           ],
           "prescrit": "9/8/8",
-          "charge_prescrite": 75.0,
+          "charge_prescrite": 77.5,
           "reps": [],
           "charge": null
         },
@@ -2532,7 +2532,7 @@
             12
           ],
           "prescrit": "13/12/12",
-          "charge_prescrite": 32.0,
+          "charge_prescrite": 34.3,
           "reps": [],
           "charge": null
         },
@@ -2543,7 +2543,7 @@
             12
           ],
           "prescrit": "13/12",
-          "charge_prescrite": 35.0,
+          "charge_prescrite": 37.5,
           "reps": [],
           "charge": null
         }
@@ -2563,7 +2563,7 @@
             6
           ],
           "prescrit": "7/6/6",
-          "charge_prescrite": 72.5,
+          "charge_prescrite": 75.0,
           "reps": [],
           "charge": null
         },
@@ -2575,7 +2575,7 @@
             8
           ],
           "prescrit": "9/8/8",
-          "charge_prescrite": 77.0,
+          "charge_prescrite": 79.5,
           "reps": [],
           "charge": null
         },
@@ -2587,7 +2587,7 @@
             10
           ],
           "prescrit": "11/10/10",
-          "charge_prescrite": 55.0,
+          "charge_prescrite": 57.5,
           "reps": [],
           "charge": null
         },
@@ -2599,7 +2599,7 @@
             8
           ],
           "prescrit": "9/8/8",
-          "charge_prescrite": 77.0,
+          "charge_prescrite": 79.5,
           "reps": [],
           "charge": null
         },
@@ -2622,7 +2622,7 @@
             10
           ],
           "prescrit": "11/10",
-          "charge_prescrite": 23.0,
+          "charge_prescrite": 25.3,
           "reps": [],
           "charge": null
         }
@@ -2642,7 +2642,7 @@
             8
           ],
           "prescrit": "9/8/8",
-          "charge_prescrite": 22.0,
+          "charge_prescrite": 24.0,
           "reps": [],
           "charge": null
         },
@@ -2654,7 +2654,7 @@
             10
           ],
           "prescrit": "11/10/10",
-          "charge_prescrite": 59.0,
+          "charge_prescrite": 61.3,
           "reps": [],
           "charge": null
         },
@@ -2666,7 +2666,7 @@
             10
           ],
           "prescrit": "11/10/10",
-          "charge_prescrite": 39.0,
+          "charge_prescrite": 41.3,
           "reps": [],
           "charge": null
         },
@@ -2732,7 +2732,7 @@
             12
           ],
           "prescrit": "13/12/12",
-          "charge_prescrite": 24.3,
+          "charge_prescrite": 25.55,
           "reps": [],
           "charge": null
         },
@@ -2744,7 +2744,7 @@
             8
           ],
           "prescrit": "9/8/8",
-          "charge_prescrite": 38.3,
+          "charge_prescrite": 40.5,
           "reps": [],
           "charge": null
         },
@@ -2790,7 +2790,74 @@
             12
           ],
           "prescrit": "13/12",
-          "charge_prescrite": 33.8,
+          "charge_prescrite": 36.0,
+          "reps": [],
+          "charge": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "seance": "Bas",
+      "semaine_cycle": 2,
+      "rir": 2,
+      "exercices": [
+        {
+          "nom": "Squat barre haute",
+          "prescrit_reps": [
+            8,
+            7,
+            7
+          ],
+          "prescrit": "8/7/7",
+          "charge_prescrite": 65.0,
+          "reps": [],
+          "charge": null
+        },
+        {
+          "nom": "Soulevé de terre roumain",
+          "prescrit_reps": [
+            10,
+            9,
+            9
+          ],
+          "prescrit": "10/9/9",
+          "charge_prescrite": 77.5,
+          "reps": [],
+          "charge": null
+        },
+        {
+          "nom": "Squat bulgare",
+          "prescrit_reps": [
+            10,
+            9,
+            9
+          ],
+          "prescrit": "10/9/9",
+          "charge_prescrite": 16.0,
+          "reps": [],
+          "charge": null
+        },
+        {
+          "nom": "Leg curl assis",
+          "prescrit_reps": [
+            14,
+            13,
+            13
+          ],
+          "prescrit": "14/13/13",
+          "charge_prescrite": 34.3,
+          "reps": [],
+          "charge": null
+        },
+        {
+          "nom": "Mollets assis",
+          "prescrit_reps": [
+            14,
+            13
+          ],
+          "prescrit": "14/13",
+          "charge_prescrite": 37.5,
           "reps": [],
           "charge": null
         }
