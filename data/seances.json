@@ -3345,6 +3345,84 @@
           "charge": null
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "seance": "Haut C",
+      "semaine_cycle": 3,
+      "rir": 1,
+      "exercices": [
+        {
+          "nom": "Développé pectoraux",
+          "prescrit_reps": [
+            15,
+            14,
+            14
+          ],
+          "prescrit": "15/14/14",
+          "charge_prescrite": 25.55,
+          "reps": [],
+          "charge": null
+        },
+        {
+          "nom": "Tirage grand dorsal unilatéral",
+          "prescrit_reps": [
+            11,
+            10,
+            10
+          ],
+          "prescrit": "11/10/10",
+          "charge_prescrite": 40.5,
+          "reps": [],
+          "charge": null
+        },
+        {
+          "nom": "Élévations latérales poulie",
+          "prescrit_reps": [
+            18,
+            17,
+            17
+          ],
+          "prescrit": "18/17/17",
+          "charge_prescrite": 6.8,
+          "reps": [],
+          "charge": null
+        },
+        {
+          "nom": "Deltoïde postérieur",
+          "prescrit_reps": [
+            15,
+            14,
+            14
+          ],
+          "prescrit": "15/14/14",
+          "charge_prescrite": 4.5,
+          "reps": [],
+          "charge": null
+        },
+        {
+          "nom": "Curl marteau au pupitre",
+          "prescrit_reps": [
+            12,
+            12
+          ],
+          "prescrit": "12/12",
+          "charge_prescrite": 12.0,
+          "reps": [],
+          "charge": null
+        },
+        {
+          "nom": "Pressdown barre droite",
+          "prescrit_reps": [
+            15,
+            14
+          ],
+          "prescrit": "15/14",
+          "charge_prescrite": 36.0,
+          "reps": [],
+          "charge": null
+        }
+      ]
     }
   ]
 }
